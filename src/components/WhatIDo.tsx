@@ -90,8 +90,9 @@ const WhatIDo = () => {
               <h3>DEVELOP</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae.
+                I build practical software that reduces friction—turning
+                workflow requirements into reliable, maintainable tools that
+                teams can actually use.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
@@ -131,8 +132,9 @@ const WhatIDo = () => {
               <h3>DESIGN</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae
+                I design scalable operational systems—mapping processes,
+                tightening documentation, and building automation (including AI
+                workflows) so compliance-heavy work stays consistent.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
